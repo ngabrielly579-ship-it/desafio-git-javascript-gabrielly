@@ -1,0 +1,263 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    color: #1d1d1d;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+}
+
+header {
+    min-height: 102px;
+    border-top: 3px solid #0b4da2;
+    border-bottom: 1px solid #d9d9d9;
+    display: flex;
+    align-items: center;
+    position: relative;
+    padding: 0 30px;
+    background: #fff;
+}
+
+.area-logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    width: 142px;
+    height: auto;
+}
+
+header nav {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+header nav ul {
+    display: flex;
+    gap: 40px;
+}
+
+header nav a {
+    color: #064fa8;
+    font-size: 20px;
+    font-weight: 600;
+    padding: 8px 3px;
+}
+
+header nav a:hover {
+    color: #002f6c;
+    border-bottom: 2px solid #064fa8;
+}
+
+main {
+    flex: 1;
+}
+
+.home {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 28px 24px 35px;
+    background: #f6f8fb;
+}
+
+.home-intro {
+    width: min(1180px, 94vw);
+    margin-bottom: 15px;
+}
+
+.home-intro h1 {
+    color: #123b70;
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+
+.home-intro p {
+    color: #555;
+    font-size: 16px;
+}
+
+.carousel-wrapper {
+    width: min(1180px, 94vw);
+    position: relative;
+}
+
+#carousel-link {
+    display: block;
+    width: 100%;
+    color: white;
+    text-decoration: none;
+    position: relative;
+    overflow: hidden;
+    border-radius: 9px;
+    background: #e8ebef;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, .12);
+}
+
+#carousel {
+    width: 100%;
+    aspect-ratio: 1440 / 628;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 100% 100%;
+    transition: background-image .4s ease-in-out;
+}
+
+
+.carousel-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 46px;
+    height: 58px;
+    border-radius: 8px;
+    background: rgba(0, 38, 84, .72);
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 3;
+    transition: background .2s ease, transform .2s ease;
+}
+
+.carousel-arrow:hover {
+    background: rgba(0, 47, 108, .92);
+    transform: translateY(-50%) scale(1.05);
+}
+
+.carousel-arrow-left {
+    left: 14px;
+}
+
+.carousel-arrow-right {
+    right: 14px;
+}
+
+#carousel-title {
+    position: absolute;
+    left: 22px;
+    bottom: 20px;
+    max-width: 520px;
+    font-size: 23px;
+    line-height: 1.25;
+    background: rgba(0, 38, 84, .78);
+    padding: 13px 19px;
+    border-radius: 6px;
+}
+
+footer {
+    min-height: 64px;
+    background: #173f82;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 28px;
+}
+
+#social ul {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+#social img {
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+}
+
+.redesociais {
+    color: white;
+    font-size: 14px;
+    margin-right: 5px;
+}
+
+.ford-footer {
+    width: 78px;
+}
+
+button {
+    border: 0;
+    background: #1456d8;
+    color: white;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #0d46b7;
+}
+
+@media (max-width: 720px) {
+    header {
+        min-height: auto;
+        padding: 16px;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .logo {
+        width: 130px;
+    }
+
+    header nav {
+        position: static;
+        transform: none;
+    }
+
+    header nav ul {
+        gap: 20px;
+    }
+
+    header nav a {
+        font-size: 17px;
+    }
+
+    .home {
+        padding: 20px 12px 28px;
+    }
+
+    .home-intro,
+    .carousel-wrapper {
+        width: 100%;
+    }
+
+    .home-intro h1 {
+        font-size: 21px;
+    }
+
+
+    .carousel-arrow {
+        width: 38px;
+        height: 48px;
+        font-size: 24px;
+    }
+
+    .carousel-arrow-left {
+        left: 8px;
+    }
+
+    .carousel-arrow-right {
+        right: 8px;
+    }
+
+    #carousel-title {
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        max-width: none;
+        font-size: 17px;
+        padding: 9px 12px;
+    }
+
+    footer {
+        padding: 0 15px;
+    }
+}
